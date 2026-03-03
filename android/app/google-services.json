@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "998367110455",
+    "project_id": "habit-formation-system",
+    "storage_bucket": "habit-formation-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998367110455:android:6807009a06ef2fec3d26b2",
+        "android_client_info": {
+          "package_name": "com.example.behavior_habit_model"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5Iql1ZIGhznfO5UU94XIV4IRU6INrE7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
